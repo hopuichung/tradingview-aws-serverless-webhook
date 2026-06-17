@@ -1,0 +1,21 @@
+# Terraform
+terraform/.terraform/
+terraform/.terraform.lock.hcl
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+terraform/terraform.tfvars
+
+# Lambda build artifacts
+dist/*.zip
+
+# Node
+node_modules/
+
+# CodeGraph
+.codegraph/
+
+# Claude
+.claude/settings.local.json
+
+# Terraform backend config (contains AWS account ID)
+terraform/backend.hcl
